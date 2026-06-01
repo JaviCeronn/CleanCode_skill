@@ -1,0 +1,17 @@
+{
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "Apply Clean Code and code-quality best practices when writing, refactoring, or reviewing Python and ML/MLOps code: SOLID principles, clean code rules, design patterns, ML-specific quality (data leakage, reproducibility, configuration), and tooling (ruff, black, mypy, pytest, pre-commit).",
+  "author": {
+    "name": "JaviCeronn"
+  },
+  "keywords": [
+    "clean-code",
+    "code-quality",
+    "solid",
+    "design-patterns",
+    "python",
+    "mlops",
+    "refactoring"
+  ]
+}

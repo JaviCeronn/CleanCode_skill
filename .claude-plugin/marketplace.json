@@ -1,0 +1,21 @@
+{
+  "name": "cleancode-mlops",
+  "owner": {
+    "name": "JaviCeronn"
+  },
+  "metadata": {
+    "description": "Clean Code & code-quality skills for Python and ML/MLOps.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "code-quality",
+      "source": "./",
+      "description": "Apply Clean Code and code-quality best practices when writing, refactoring, or reviewing Python and ML/MLOps code: SOLID principles, clean code rules, design patterns, ML-specific quality (data leakage, reproducibility, configuration), and tooling (ruff, black, mypy, pytest, pre-commit).",
+      "version": "1.0.0",
+      "author": {
+        "name": "JaviCeronn"
+      }
+    }
+  ]
+}
